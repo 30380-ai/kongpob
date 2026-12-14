@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานและโครงงาน | Portfolio ก้องภพ บรรลังเดช</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-slate-700">ก้องภพ <span class="text-slate-400 font-normal">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ประวัติ</a><a href="projects.html" class="px-3 py-2 rounded-md text-sm font-medium bg-slate-700 text-white">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">กิจกรรม</a><a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-slate-700" aria-label="เมนู">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-2 text-sm text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-sm text-slate-700">ประวัติ</a><a href="projects.html" class="block px-4 py-2 text-sm bg-slate-700 text-white">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-sm text-slate-700">กิจกรรม</a><a href="contact.html" class="block px-4 py-2 text-sm text-slate-700">ติดต่อ</a></div>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl font-bold text-slate-700">ผลงานและโครงงาน</h1>
+  <div class="mt-6 flex flex-wrap gap-2" id="filters">
+    <button data-f="all" class="filter-btn px-4 py-2 rounded-full text-sm bg-slate-700 text-white">ทั้งหมด</button>
+    <button data-f="วิชาการ" class="filter-btn px-4 py-2 rounded-full text-sm bg-slate-200 text-slate-700">วิชาการ</button>
+    <button data-f="กิจกรรม/สร้างสรรค์" class="filter-btn px-4 py-2 rounded-full text-sm bg-slate-200 text-slate-700">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" id="grid">
+    <article class="card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col" data-cat="วิชาการ" data-desc="โครงงานวิทยาศาสตร์ที่ทดสอบสารสกัดจากพืชสมุนไพรในห้องปฏิบัติการ เพื่อวัดประสิทธิภาพในการยับยั้งเชื้อแบคทีเรียทั่วไป ได้รับรางวัลระดับโรงเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 1: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="การศึกษาสารสกัดจากพืชท้องถิ่นต้านแบคทีเรีย" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <div class="p-4 flex-1 flex flex-col">
+        <span class="text-xs text-slate-500">วิชาการ</span>
+        <h3 class="font-bold text-slate-700 mt-1 card-title">การศึกษาสารสกัดจากพืชท้องถิ่นต้านแบคทีเรีย</h3>
+        <button class="open-modal mt-auto pt-4 text-left text-sm font-medium text-slate-600 hover:text-slate-900">ดูรายละเอียด →</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col" data-cat="วิชาการ" data-desc="ออกแบบและสร้างอุปกรณ์วัดค่า pH และความขุ่นของน้ำ แสดงผลผ่านหน้าจอ เพื่อใช้ตรวจสอบคุณภาพน้ำในชุมชน">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 2: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80" alt="เครื่องวัดคุณภาพน้ำอัจฉริยะด้วย Arduino" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <div class="p-4 flex-1 flex flex-col">
+        <span class="text-xs text-slate-500">วิชาการ</span>
+        <h3 class="font-bold text-slate-700 mt-1 card-title">เครื่องวัดคุณภาพน้ำอัจฉริยะด้วย Arduino</h3>
+        <button class="open-modal mt-auto pt-4 text-left text-sm font-medium text-slate-600 hover:text-slate-900">ดูรายละเอียด →</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col" data-cat="วิชาการ" data-desc="รวบรวมและวิเคราะห์ข้อมูลฝุ่นย้อนหลัง 3 ปี หาความสัมพันธ์กับสภาพอากาศและเสนอแนวทางลดผลกระทบต่อนักเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 3: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="การวิเคราะห์ข้อมูลฝุ่น PM2.5 ในกรุงเทพฯ" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <div class="p-4 flex-1 flex flex-col">
+        <span class="text-xs text-slate-500">วิชาการ</span>
+        <h3 class="font-bold text-slate-700 mt-1 card-title">การวิเคราะห์ข้อมูลฝุ่น PM2.5 ในกรุงเทพฯ</h3>
+        <button class="open-modal mt-auto pt-4 text-left text-sm font-medium text-slate-600 hover:text-slate-900">ดูรายละเอียด →</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col" data-cat="กิจกรรม/สร้างสรรค์" data-desc="ออกแบบชุดทดลองง่ายๆ และสื่อภาพประกอบ ถ่ายทอดความรู้วิทยาศาสตร์ให้น้องๆ ชั้นประถมอย่างสนุกสนาน">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 4: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80" alt="สื่อการสอนวิทยาศาสตร์สำหรับน้องประถม" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <div class="p-4 flex-1 flex flex-col">
+        <span class="text-xs text-slate-500">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold text-slate-700 mt-1 card-title">สื่อการสอนวิทยาศาสตร์สำหรับน้องประถม</h3>
+        <button class="open-modal mt-auto pt-4 text-left text-sm font-medium text-slate-600 hover:text-slate-900">ดูรายละเอียด →</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col" data-cat="กิจกรรม/สร้างสรรค์" data-desc="ริเริ่มและนำทีมเพื่อนนักเรียน 20 คน จัดกิจกรรมคัดแยกขยะและรณรงค์ จนปริมาณขยะพลาสติกในโรงเรียนลดลงอย่างเห็นได้ชัด">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 5: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="โครงการรณรงค์ลดขยะพลาสติกในโรงเรียน" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <div class="p-4 flex-1 flex flex-col">
+        <span class="text-xs text-slate-500">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold text-slate-700 mt-1 card-title">โครงการรณรงค์ลดขยะพลาสติกในโรงเรียน</h3>
+        <button class="open-modal mt-auto pt-4 text-left text-sm font-medium text-slate-600 hover:text-slate-900">ดูรายละเอียด →</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col" data-cat="วิชาการ" data-desc="เขียนและเรียบเรียงบทความอธิบายแนวคิดฟิสิกส์ควอนตัมด้วยภาษาเข้าใจง่าย เผยแพร่ในวารสารโรงเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 6: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="บทความวิชาการ: ควอนตัมเบื้องต้นสำหรับวัยรุ่น" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <div class="p-4 flex-1 flex flex-col">
+        <span class="text-xs text-slate-500">วิชาการ</span>
+        <h3 class="font-bold text-slate-700 mt-1 card-title">บทความวิชาการ: ควอนตัมเบื้องต้นสำหรับวัยรุ่น</h3>
+        <button class="open-modal mt-auto pt-4 text-left text-sm font-medium text-slate-600 hover:text-slate-900">ดูรายละเอียด →</button>
+      </div>
+    </article>
+  </div>
+</main>
+<!-- Modal -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto">
+    <!-- รูปใน Modal ถูกดึงจากรูปปกของการ์ดอัตโนมัติ (เปลี่ยนที่การ์ดด้านบนได้เลย) -->
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+    <div class="p-6">
+      <h3 id="mTitle" class="text-xl font-bold text-slate-700"></h3>
+      <p id="mDesc" class="mt-3 text-slate-600 leading-relaxed"></p>
+      <button id="mClose" class="mt-6 px-5 py-2 rounded-lg bg-slate-700 text-white hover:bg-slate-800">ปิด</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-slate-800 text-slate-300 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-2 text-sm">
+    <p>© 2026 ก้องภพ บรรลังเดช · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+
+const modal=document.getElementById('modal');
+document.querySelectorAll('.open-modal').forEach(b=>b.onclick=()=>{
+  const c=b.closest('.card');
+  mImg.src=c.querySelector('img').src;
+  mTitle.textContent=c.querySelector('.card-title').textContent;
+  mDesc.textContent=c.dataset.desc;
+  modal.classList.remove('hidden');
+});
+mClose.onclick=()=>modal.classList.add('hidden');
+modal.onclick=e=>{if(e.target===modal)modal.classList.add('hidden')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.add('hidden')});
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll('.filter-btn').forEach(x=>x.className='filter-btn px-4 py-2 rounded-full text-sm bg-slate-200 text-slate-700');
+  btn.className='filter-btn px-4 py-2 rounded-full text-sm bg-slate-700 text-white';
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',btn.dataset.f!=='all'&&c.dataset.cat!==btn.dataset.f));
+});
+</script>
+</body>
+</html>

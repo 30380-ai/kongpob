@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ประวัติส่วนตัว | Portfolio ก้องภพ บรรลังเดช</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-slate-700">ก้องภพ <span class="text-slate-400 font-normal">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium bg-slate-700 text-white">ประวัติ</a><a href="projects.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">กิจกรรม</a><a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-slate-700" aria-label="เมนู">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-2 text-sm text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-sm bg-slate-700 text-white">ประวัติ</a><a href="projects.html" class="block px-4 py-2 text-sm text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-sm text-slate-700">กิจกรรม</a><a href="contact.html" class="block px-4 py-2 text-sm text-slate-700">ติดต่อ</a></div>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl font-bold text-slate-700">ประวัติส่วนตัว</h1>
+  <div class="mt-8 grid md:grid-cols-5 gap-8 items-start">
+    <div class="md:col-span-2">
+      <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/บรรยากาศการเรียน: images/about.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="รูปบรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-md" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+    </div>
+    <div class="md:col-span-3 space-y-6">
+      <section class="bg-white rounded-xl p-6 border border-slate-200">
+        <h2 class="font-bold text-slate-700 text-lg">ข้อมูลทั่วไป</h2>
+        <p class="mt-2">ชื่อ-นามสกุล: ก้องภพ บรรลังเดช</p>
+        <p>วันเกิด: 1 มกราคม 2551 (ตัวอย่าง — แก้ไขเป็นข้อมูลจริง)</p>
+      </section>
+      <section class="bg-white rounded-xl p-6 border border-slate-200">
+        <h2 class="font-bold text-slate-700 text-lg">ประวัติการศึกษา</h2>
+        <ul class="mt-2 space-y-1">
+          <li>• ม.4–ม.6: โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา (แผนวิทย์-คณิต)</li>
+          <li>• ม.1–ม.3: โรงเรียนตัวอย่างวิทยา</li>
+          <li>• <b>GPAX: 3.85</b> (ตัวอย่าง — แก้ไขเป็นเกรดจริง)</li>
+        </ul>
+      </section>
+      <section class="bg-white rounded-xl p-6 border border-slate-200">
+        <h2 class="font-bold text-slate-700 text-lg">Statement of Purpose</h2>
+        <p class="mt-2 leading-relaxed text-slate-600">ผมหลงใหลวิทยาศาสตร์ตั้งแต่ได้ทดลองในห้องปฏิบัติการครั้งแรก การตั้งคำถามและค้นหาคำตอบด้วยข้อมูลทำให้ผมเห็นว่าวิทยาศาสตร์ช่วยแก้ปัญหาใกล้ตัวได้จริง ผมจึงมุ่งมั่นเข้าศึกษาต่อคณะวิทยาศาสตร์ เพื่อพัฒนาความรู้และนำไปสร้างประโยชน์ต่อชุมชนและสังคม (ข้อความตัวอย่าง — ปรับเป็นเรื่องราวของคุณเอง)</p>
+      </section>
+    </div>
+  </div>
+  <section class="mt-12">
+    <h2 class="text-2xl font-bold text-slate-700">ทักษะความสามารถ</h2>
+    <div class="mt-6 grid grid-cols-2 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center gap-3"><span class="text-3xl">🔬</span><span class="font-medium">ทักษะห้องปฏิบัติการ</span></div>
+      <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center gap-3"><span class="text-3xl">📊</span><span class="font-medium">วิเคราะห์ข้อมูล</span></div>
+      <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center gap-3"><span class="text-3xl">💻</span><span class="font-medium">เขียนโปรแกรมพื้นฐาน (Python)</span></div>
+      <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center gap-3"><span class="text-3xl">🗣️</span><span class="font-medium">การนำเสนอและสื่อสาร</span></div>
+      <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center gap-3"><span class="text-3xl">🤝</span><span class="font-medium">ทำงานเป็นทีม / ภาวะผู้นำ</span></div>
+      <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center gap-3"><span class="text-3xl">🌐</span><span class="font-medium">ภาษาอังกฤษ (IELTS 6.5)</span></div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-slate-800 text-slate-300 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-2 text-sm">
+    <p>© 2026 ก้องภพ บรรลังเดช · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+
+</script>
+</body>
+</html>

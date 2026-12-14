@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | Portfolio ก้องภพ บรรลังเดช</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-slate-700">ก้องภพ <span class="text-slate-400 font-normal">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ประวัติ</a><a href="projects.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-md text-sm font-medium bg-slate-700 text-white">กิจกรรม</a><a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-slate-700" aria-label="เมนู">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-2 text-sm text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-sm text-slate-700">ประวัติ</a><a href="projects.html" class="block px-4 py-2 text-sm text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-sm bg-slate-700 text-white">กิจกรรม</a><a href="contact.html" class="block px-4 py-2 text-sm text-slate-700">ติดต่อ</a></div>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl font-bold text-slate-700">กิจกรรมและเกียรติบัตร</h1>
+  <h2 class="mt-10 text-xl font-bold text-slate-700">แกลเลอรีกิจกรรม</h2>
+  <div class="mt-4 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity1.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" alt="ค่ายวิชาการวิทยาศาสตร์" class="lightbox w-full aspect-square object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm text-slate-600">ค่ายวิชาการวิทยาศาสตร์</figcaption>
+    </figure>
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity2.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=600&q=80" alt="กิจกรรมจิตอาสาพัฒนาชุมชน" class="lightbox w-full aspect-square object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm text-slate-600">กิจกรรมจิตอาสาพัฒนาชุมชน</figcaption>
+    </figure>
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity3.jpg -->
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="แข่งขันวิชาการระดับโรงเรียน" class="lightbox w-full aspect-square object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm text-slate-600">แข่งขันวิชาการระดับโรงเรียน</figcaption>
+    </figure>
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity4.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="กิจกรรมกลุ่มนักเรียน" class="lightbox w-full aspect-square object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm text-slate-600">กิจกรรมกลุ่มนักเรียน</figcaption>
+    </figure>
+  </div>
+  <h2 class="mt-12 text-xl font-bold text-slate-700">เกียรติบัตร (คลิกเพื่อขยาย)</h2>
+  <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-6">
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/certificate1.jpg -->
+<img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรการแข่งขันวิทยาศาสตร์" class="lightbox w-full aspect-video object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm font-medium text-slate-700">เกียรติบัตรการแข่งขันวิทยาศาสตร์</figcaption>
+    </figure>
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/certificate2.jpg -->
+<img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรค่ายวิชาการ" class="lightbox w-full aspect-video object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm font-medium text-slate-700">เกียรติบัตรค่ายวิชาการ</figcaption>
+    </figure>
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/certificate3.jpg -->
+<img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรจิตอาสา" class="lightbox w-full aspect-video object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm font-medium text-slate-700">เกียรติบัตรจิตอาสา</figcaption>
+    </figure>
+    <figure class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/certificate4.jpg -->
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรผลการเรียนดีเด่น" class="lightbox w-full aspect-video object-cover cursor-zoom-in" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+      <figcaption class="p-3 text-sm font-medium text-slate-700">เกียรติบัตรผลการเรียนดีเด่น</figcaption>
+    </figure>
+  </div>
+</main>
+<!-- Lightbox -->
+<div id="lb" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4 cursor-zoom-out">
+  <img id="lbImg" src="" alt="" class="max-h-[90vh] max-w-full rounded-lg">
+</div>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-slate-800 text-slate-300 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-2 text-sm">
+    <p>© 2026 ก้องภพ บรรลังเดช · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+
+const lb=document.getElementById('lb');
+document.querySelectorAll('.lightbox').forEach(i=>i.onclick=()=>{lbImg.src=i.src;lbImg.alt=i.alt;lb.classList.remove('hidden')});
+lb.onclick=()=>lb.classList.add('hidden');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.add('hidden')});
+</script>
+</body>
+</html>

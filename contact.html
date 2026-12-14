@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio ก้องภพ บรรลังเดช</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+<!-- Navbar (เหมือนกันทุกหน้า) -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-slate-700">ก้องภพ <span class="text-slate-400 font-normal">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ประวัติ</a><a href="projects.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-200">กิจกรรม</a><a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium bg-slate-700 text-white">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-slate-700" aria-label="เมนู">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-2 text-sm text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-sm text-slate-700">ประวัติ</a><a href="projects.html" class="block px-4 py-2 text-sm text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-sm text-slate-700">กิจกรรม</a><a href="contact.html" class="block px-4 py-2 text-sm bg-slate-700 text-white">ติดต่อ</a></div>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl font-bold text-slate-700">ติดต่อ</h1>
+  <div class="mt-8 grid md:grid-cols-2 gap-8">
+    <section class="bg-white rounded-xl border border-slate-200 p-6">
+      <h2 class="font-bold text-slate-700 text-lg">ช่องทางการติดต่อ</h2>
+      <ul class="mt-4 space-y-3">
+        <li>📧 อีเมล: kongphop.example@email.com</li>
+        <li>📞 โทร: 08x-xxx-xxxx</li>
+        <li>💬 Line: @kongphop</li>
+        <li>📷 Instagram: @kongphop.sci</li>
+      </ul>
+      <div class="mt-6 flex items-center gap-4">
+        <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qrcode.png -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~kongphop" alt="QR Code ตัวอย่าง" class="w-32 h-32 aspect-square object-cover rounded-lg border border-slate-200" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image'">
+        <p class="text-sm text-slate-500">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+      </div>
+    </section>
+    <section class="bg-white rounded-xl border border-slate-200 p-6">
+      <h2 class="font-bold text-slate-700 text-lg">ส่งข้อความถึงฉัน</h2>
+      <form id="cf" class="mt-4 space-y-4">
+        <div><label class="block text-sm mb-1">ชื่อ</label><input required type="text" class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-slate-500"></div>
+        <div><label class="block text-sm mb-1">อีเมล</label><input required type="email" class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-slate-500"></div>
+        <div><label class="block text-sm mb-1">ข้อความ</label><textarea required rows="4" class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-slate-500"></textarea></div>
+        <button type="submit" class="px-6 py-2 rounded-lg bg-slate-700 text-white hover:bg-slate-800">ส่งข้อความ</button>
+        <p id="ok" class="hidden text-sm text-green-700">ส่งข้อความเรียบร้อยแล้ว (เดโม — ยังไม่ได้เชื่อมระบบส่งจริง)</p>
+      </form>
+    </section>
+  </div>
+</main>
+
+<!-- Footer (เหมือนกันทุกหน้า) -->
+<footer class="bg-slate-800 text-slate-300 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-2 text-sm">
+    <p>© 2026 ก้องภพ บรรลังเดช · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+
+cf.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');cf.reset()};
+</script>
+</body>
+</html>
